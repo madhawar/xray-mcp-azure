@@ -1,0 +1,10 @@
+# Secrets are NOT read from files — they come from Azure Key Vault (DefaultAzureCredential)
+# or injected env vars. Still, never let a stray .env be committed.
+.env
+.env.*
+
+# Build output
+dist/
+
+# Dependencies
+node_modules/
